@@ -1,1 +1,1 @@
-Welcome to the shiohara wiki!
+Welcome to the Viglet Shiohara CMS wiki!
